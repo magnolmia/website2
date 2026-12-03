@@ -4,7 +4,36 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hey, this is me.</title>
-  <link rel="stylesheet" href="style.css">
+  <style>
+:root { --bg:#100c10; --card:#1b141a; --text:#f7eef3; --muted:#b9a7b1; --pink:#ff477e; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui, sans-serif; }
+header, main { max-width:720px; margin:auto; padding:0 22px; }
+header { display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; padding-top:24px; }
+a { color:var(--pink); }
+nav { display:flex; gap:18px; }
+nav a { color:var(--muted); text-decoration:none; }
+nav a:hover { color:var(--pink); }
+.logo { font-weight:800; text-decoration:none; }
+section { padding:56px 0; scroll-margin-top:16px; }
+canvas { width:100%; height:220px; touch-action:pan-y; }
+.label { color:var(--pink); font:700 .75rem monospace; letter-spacing:.12em; text-transform:uppercase; }
+h1 { font-size:clamp(2.6rem, 10vw, 4.5rem); line-height:1.05; letter-spacing:-.04em; margin:12px 0 24px; }
+.cursor { display:inline-block; width:.4em; height:.8em; margin-left:8px; background:var(--pink); animation:blink 1s step-end infinite; }
+@keyframes blink { 50% { opacity:0; } }
+.muted, small { color:var(--muted); }
+blockquote { margin:28px 0; padding-left:18px; border-left:3px solid var(--pink); font-style:italic; }
+.btn { display:inline-block; margin:0 8px 10px 0; padding:11px 20px; border:1px solid #443340; border-radius:8px; color:var(--text); text-decoration:none; }
+.primary { background:var(--pink); border-color:var(--pink); color:#19070d; font-weight:700; }
+article { background:var(--card); padding:4px 22px 18px; margin-bottom:16px; border:1px solid #33252f; border-radius:12px; transition:.2s; }
+article:hover { transform:translateY(-3px); border-color:var(--pink); }
+.terminal { background:#080608; padding:18px; border-radius:12px; font-family:monospace; }
+#output { white-space:pre-wrap; margin-bottom:10px; }
+form { display:flex; gap:8px; color:var(--pink); }
+input { flex:1; min-width:0; background:none; border:0; border-bottom:1px solid #443340; color:var(--text); font:16px monospace; }
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .cursor { animation:none; } }
+</style>
 </head>
 <body>
   <header>
