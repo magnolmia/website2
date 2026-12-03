@@ -1,47 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hey, this is me.</title>
-  <!-- THIS LINE CONNECTS TO THE CSS FILE -->
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hey, this is me.</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <header>
+    <a class="logo" href="#">M.</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#now">Now</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-  <header class="container">
-    <div class="logo">M.</div>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#work">Work</a>
-      <a href="#now">Now</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+  <main>
+    <section class="hero">
+      <canvas id="dots" aria-hidden="true"></canvas>
+      <p class="label">Design · Development · Creative</p>
+      <h1>Hey, this is me.<span class="cursor"></span></h1>
+      <p class="muted">I’m a generalist interested in software, design, technology, and building cool things on the internet.</p>
+      <blockquote>“Simplicity is the ultimate sophistication.”</blockquote>
+      <a class="btn primary" href="#work">My projects</a>
+      <a class="btn" href="https://github.com/YOUR-USERNAME">GitHub</a>
+      <a class="btn" href="https://linkedin.com/in/YOUR-NAME">LinkedIn</a>
+    </section>
 
-  <main class="container">
-    <div class="tags">
-      Design · Development · Creative
-    </div>
+    <section id="about">
+      <h2>About</h2>
+      <p>[Who you are, what you study or do, and what you enjoy making.]</p>
+    </section>
 
-    <h1>
-      Hey, this is me.<span class="cursor"></span>
-    </h1>
+    <section id="work">
+      <h2>Work</h2>
+      <article>
+        <h3>[Project one]</h3>
+        <p>[What it does and why you built it.]</p>
+        <small>HTML · CSS</small>
+      </article>
+      <article>
+        <h3>[Project two]</h3>
+        <p>[What it does and what you learned.]</p>
+        <small>[Tools used]</small>
+      </article>
+    </section>
 
-    <p class="intro">
-      I’m a generalist interested in software, design, technology, and building cool things on the internet. Welcome to my little corner of the web.
-    </p>
+    <section id="now">
+      <h2>Now</h2>
+      <ul>
+        <li><b>Building:</b> this website</li>
+        <li><b>Learning:</b> [topic]</li>
+        <li><b>Listening:</b> [music or podcast]</li>
+      </ul>
+    </section>
 
-    <blockquote>
-      “Simplicity is the ultimate sophistication.”
-    </blockquote>
-
-    <div class="button-group">
-      <a href="#" class="btn btn-primary">My Projects</a>
-      <a href="#" class="btn btn-secondary">GitHub</a>
-      <a href="#" class="btn btn-secondary">LinkedIn</a>
-    </div>
-  </main>
-
+    <section id="contact">
+      <h2>Say hello</h2>
+      <p><a href="mailto:you@example.com">you@example.com</a></p>
+      <div class="terminal">
+        <div id="output" aria-live="polite">Type "help" and press Enter.</div>
+        <form id="form">
+          <span>$</span>
+          <input id="command" aria-label="Command" autocomplete="off" autocapitalize="off">
+        </form>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
 </body>
 </html>
