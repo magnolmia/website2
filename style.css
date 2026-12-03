@@ -1,0 +1,140 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #ffffff;
+  color: #111111;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  /* Subtle modern grid background */
+  background-image: 
+    linear-gradient(#f0f0f0 1px, transparent 1px),
+    linear-gradient(90deg, #f0f0f0 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+header {
+  padding: 32px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.2rem;
+  color: #ff477e; /* Modern Pink */
+}
+
+nav a {
+  text-decoration: none;
+  color: #555555;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-left: 24px;
+  transition: color 0.2s ease;
+}
+
+nav a:hover {
+  color: #ff477e;
+}
+
+main {
+  padding: 60px 0 120px;
+}
+
+.tags {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #ff477e;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+
+h1 {
+  font-size: 4rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 24px;
+  letter-spacing: -0.03em;
+}
+
+.cursor {
+  display: inline-block;
+  width: 0.5em;
+  height: 0.8em;
+  background-color: #ff477e;
+  margin-left: 8px;
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.intro {
+  font-size: 1.2rem;
+  color: #555555;
+  max-width: 600px;
+  margin-bottom: 40px;
+}
+
+blockquote {
+  border-left: 3px solid #ff477e;
+  padding-left: 20px;
+  margin-bottom: 48px;
+  font-style: italic;
+  color: #555555;
+  font-size: 1.1rem;
+}
+
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn {
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  border: 2px solid transparent;
+}
+
+.btn-primary {
+  background-color: #ff477e;
+  color: white;
+  box-shadow: 0 4px 14px rgba(255, 71, 126, 0.3);
+}
+
+.btn-primary:hover {
+  background-color: #e6396b;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background-color: white;
+  color: #111111;
+  border-color: #e5e5e5;
+}
+
+.btn-secondary:hover {
+  border-color: #ff477e;
+  color: #ff477e;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  nav { display: none; }
+  .btn { width: 100%; }
+}
