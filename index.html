@@ -1,103 +1,124 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hey, this is me.</title>
-  <style>
-:root { --bg:#100c10; --card:#1b141a; --text:#f7eef3; --muted:#b9a7b1; --pink:#ff477e; }
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui, sans-serif; }
-header, main { max-width:720px; margin:auto; padding:0 22px; }
-header { display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; padding-top:24px; }
-a { color:var(--pink); }
-nav { display:flex; gap:18px; }
-nav a { color:var(--muted); text-decoration:none; }
-nav a:hover { color:var(--pink); }
-.logo { font-weight:800; text-decoration:none; }
-section { padding:56px 0; scroll-margin-top:16px; }
-canvas { width:100%; height:220px; touch-action:pan-y; }
-.label { color:var(--pink); font:700 .75rem monospace; letter-spacing:.12em; text-transform:uppercase; }
-h1 { font-size:clamp(2.6rem, 10vw, 4.5rem); line-height:1.05; letter-spacing:-.04em; margin:12px 0 24px; }
-.cursor { display:inline-block; width:.4em; height:.8em; margin-left:8px; background:var(--pink); animation:blink 1s step-end infinite; }
-@keyframes blink { 50% { opacity:0; } }
-.muted, small { color:var(--muted); }
-blockquote { margin:28px 0; padding-left:18px; border-left:3px solid var(--pink); font-style:italic; }
-.btn { display:inline-block; margin:0 8px 10px 0; padding:11px 20px; border:1px solid #443340; border-radius:8px; color:var(--text); text-decoration:none; }
-.primary { background:var(--pink); border-color:var(--pink); color:#19070d; font-weight:700; }
-article { background:var(--card); padding:4px 22px 18px; margin-bottom:16px; border:1px solid #33252f; border-radius:12px; transition:.2s; }
-article:hover { transform:translateY(-3px); border-color:var(--pink); }
-.terminal { background:#080608; padding:18px; border-radius:12px; font-family:monospace; }
-#output { white-space:pre-wrap; margin-bottom:10px; }
-form { display:flex; gap:8px; color:var(--pink); }
-input { flex:1; min-width:0; background:none; border:0; border-bottom:1px solid #443340; color:var(--text); font:16px monospace; }
-@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .cursor { animation:none; } }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mia Busch</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <a class="logo" href="#">M.</a>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#work">Work</a>
-      <a href="#now">Now</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+  <canvas id="dots" aria-hidden="true"></canvas>
+  <header>
+    <a class="logo" href="#">Mia Busch</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#next">Next</a>
+      <a href="#play">Play</a>
+    </nav>
+  </header>
 
-  <main>
-    <section class="hero">
-      <canvas id="dots" aria-hidden="true"></canvas>
-      <p class="label">Design · Development · Creative</p>
-      <h1>Hey, this is me.<span class="cursor"></span></h1>
-      <p class="muted">I’m a generalist interested in software, design, technology, and building cool things on the internet.</p>
-      <blockquote>“Simplicity is the ultimate sophistication.”</blockquote>
-      <a class="btn primary" href="#work">My projects</a>
-      <a class="btn" href="https://github.com/YOUR-USERNAME">GitHub</a>
-      <a class="btn" href="https://linkedin.com/in/YOUR-NAME">LinkedIn</a>
-    </section>
+  <main>
+    <section class="hero">
+      <p class="label">Biology · Mushrooms · Melanin</p>
+      <h1>Hi, I’m Mia.</h1>
+      <p class="muted">I research how fungi protect themselves, and what their dark pigment, melanin, could do for us.</p>
+      <a class="btn" href="#research">See my research</a>
+    </section>
 
-    <section id="about">
-      <h2>About</h2>
-      <p>[Who you are, what you study or do, and what you enjoy making.]</p>
-    </section>
+    <section id="about">
+      <h2>About me</h2>
+      <div class="card">
+        <p><b>Name:</b> Mia Busch<br><b>Age:</b> 13 years old</p>
+        <p>I got curious after learning that some fungi keep growing in Chernobyl despite the radiation. Since then I have been exploring melanin, in books and in the lab.</p>
+      </div>
+    </section>
 
-    <section id="work">
-      <h2>Work</h2>
-      <article>
-        <h3>[Project one]</h3>
-        <p>[What it does and why you built it.]</p>
-        <small>HTML · CSS</small>
-      </article>
-      <article>
-        <h3>[Project two]</h3>
-        <p>[What it does and what you learned.]</p>
-        <small>[Tools used]</small>
-      </article>
-    </section>
+    <section id="research">
+      <h2>Research</h2>
+      <p class="muted">Melanin is the pigment that colours our hair, eyes and skin. Many fungi use it as a shield against stress.</p>
 
-    <section id="now">
-      <h2>Now</h2>
-      <ul>
-        <li><b>Building:</b> this website</li>
-        <li><b>Learning:</b> [topic]</li>
-        <li><b>Listening:</b> [music or podcast]</li>
-      </ul>
-    </section>
+      <article>
+        <p class="label">Lab experiment · Jugend forscht junior 2026 · German</p>
+        <h3>Do stressed mushrooms make more melanin?</h3>
+        <p class="muted">A team project by Mia Busch and Amalia Grunwald. Original title: <span lang="de">Radioprotektive Eigenschaften von Pilzen: Melaninbildung im Pilzmycel unter Stress</span>.</p>
+        <h4>What we did</h4>
+        <ol>
+          <li>Grew the mycelium (the root-like network) of edible mushrooms on agar plates.</li>
+          <li>Measured melanin with a spectrophotometer. The Judas’s ear mushroom (<i>Auricularia auricula-judae</i>) came out on top, so we chose it.</li>
+          <li>Stressed it with UV light, heat and cold, as we could not use gamma radiation.</li>
+        </ol>
+        <h4>What we found</h4>
+        <div class="stats">
+          <p><strong>+519%</strong>melanin with UV-A, dish lids off</p>
+          <p><strong>+214%</strong>melanin with UV-C, dish lids off</p>
+        </div>
+        <h4>Melanin per fresh mass (µg/mg)</h4>
+        <p class="muted">Approximate values, read from Figure 13 (dish lids off). The UV results varied widely.</p>
+        <div class="bars">
+          <p><span>Dark control</span><i style="--v:.35"></i><b>≈ 0.35</b></p>
+          <p><span>UV-A</span><i style="--v:2.2"></i><b>≈ 2.2</b></p>
+          <p><span>UV-C</span><i style="--v:1.1"></i><b>≈ 1.1</b></p>
+        </div>
 
-    <section id="contact">
-      <h2>Say hello</h2>
-      <p><a href="mailto:you@example.com">you@example.com</a></p>
-      <div class="terminal">
-        <div id="output" aria-live="polite">Type "help" and press Enter.</div>
-        <form id="form">
-          <span>$</span>
-          <input id="command" aria-label="Command" autocomplete="off" autocapitalize="off">
-        </form>
-      </div>
-    </section>
-  </main>
-  <script src="script.js"></script>
+        <h4>The dishes after 4 days</h4>
+        <div class="dishes">
+          <figure><img src="images/dish0.jpg" alt="Petri dish with a large white fungal colony" width="218" height="218"><figcaption>Control</figcaption></figure>
+          <figure><img src="images/dish1.jpg" alt="Petri dish with a smaller colony after UV-A" width="218" height="218"><figcaption>UV-A</figcaption></figure>
+          <figure><img src="images/dish2.jpg" alt="Petri dish with a very small colony after UV-C" width="218" height="218"><figcaption>UV-C</figcaption></figure>
+        </div>
+
+        <h4>Choosing the mushroom</h4>
+        <table>
+          <tr><th>Species</th><th>Melanin (µg/mg fresh mass)</th></tr>
+          <tr><td><i>Auricularia auricula-judae</i></td><td>0.397</td></tr>
+          <tr><td><i>Agaricus bisporus</i></td><td>0.387</td></tr>
+        </table>
+
+        <ul>
+          <li>These are results from one run, with a wide spread between samples. The open dishes also dried out, which may have added stress.</li>
+          <li>With the lids on, the results were mixed.</li>
+          <li>With the lids off, UV-treated fungi grew much more slowly.</li>
+          <li>At 50&nbsp;°C the fungus died. After cold (5&nbsp;°C) it could grow again. Melanin was not measured here.</li>
+        </ul>
+        <a class="btn" href="Melanin-no-cover.pdf">Read the paper (PDF, German)</a>
+      </article>
+
+      <article>
+        <p class="label">Literature research · 2026 · English</p>
+        <h3>Fungal melanin: applications in biotechnology</h3>
+        <p class="muted">By Mia Selin Busch.</p>
+        <p><b>Question:</b> What are melanin’s properties, and how could we use them?</p>
+        <p><b>Method:</b> Reading and summarising published studies.</p>
+        <h4>Possible uses</h4>
+        <ul class="uses">
+          <li>Radiation protection</li>
+          <li>Dyeing wool</li>
+          <li>Drug delivery and cancer therapy research</li>
+          <li>Sunscreen and cosmetics</li>
+          <li>Energy storage and solar cells</li>
+        </ul>
+        <p>Many of these are still being researched. There is a risk too: melanin can also help harmful fungi and bacteria resist drugs and the immune system.</p>
+        <a class="btn" href="Mia_melanin_paper_final_draft.pdf">Read the paper (PDF, English)</a>
+      </article>
+    </section>
+
+    <section id="next">
+      <h2>What’s next</h2>
+      <p>I want to keep experimenting with melanin and <i>Auricularia auricula-judae</i>, and learn more about how it might protect against radiation.</p>
+    </section>
+
+    <section id="play">
+      <h2>Play</h2>
+      <div class="terminal">
+        <div id="output" aria-live="polite">Type "help" and press Enter.</div>
+        <form id="form">
+          <span>$</span>
+          <input id="command" aria-label="Command" autocomplete="off" autocapitalize="off">
+        </form>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
 </body>
 </html>
